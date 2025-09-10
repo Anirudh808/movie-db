@@ -29,7 +29,7 @@ const App = () => {
     try {
       const endpoint = query
         ? `${API_BASE_URL}?apiKey=${API_KEY}&s=${encodeURIComponent(query)}`
-        : `${API_BASE_URL}?apiKey=${API_KEY}&s=Inter`;
+        : `${API_BASE_URL}?apiKey=${API_KEY}&s=star`;
 
       const response = await fetch(endpoint);
 
